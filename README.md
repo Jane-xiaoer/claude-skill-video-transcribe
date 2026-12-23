@@ -12,6 +12,8 @@
 
 ## 快速开始
 
+暂无本地终端或只想先试一条视频/音频（有字幕直接抓、无字幕走 Gemini 2.5 Flash 转录，并输出快速摘要/结构化笔记/再创作内容），可直接[在浏览器免安装运行 VideoTranscribe](https://socialistic.ai/zh/skill/claude-skill-video-transcribe-5ec3d2?utm_source=github&utm_medium=readme&utm_campaign=20261209-audio-transcription&utm_content=hyperlink)；需要本地 CLI、`mlx-whisper` 离线模式或接入 Agent 目录请按下方步骤安装。
+
 ```bash
 # 转录本地视频
 python3 Tools/transcribe.py --input "video.mp4"
